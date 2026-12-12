@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+Keep quiz question content, scoring, ranks, and shuffling in client-safe `src/lib/quiz.ts` so core rules stay independently testable.
